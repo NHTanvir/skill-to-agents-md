@@ -1,0 +1,10 @@
+{
+  "name": "demo",
+  "dependencies": {
+    "zod": "^3.0.0",
+    "@azure/cosmos": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
