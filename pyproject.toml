@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "skill-to-agents-md"
+version = "0.1.0"
+description = "Turn a folder of agent skills (SKILL.md) into a compact, project-filtered AGENTS.md skills index."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6.0,<7"]
+authors = [{ name = "NHTanvir" }]
+keywords = ["agents-md", "agent-skills", "skill-md", "context-engineering", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Typing :: Typed",
+]
+
+[project.scripts]
+skill-to-agents-md = "skill_to_agents_md.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.7",
+  "mypy==2.4.1",
+  "types-pyyaml==6.0.12.20261206",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skill_to_agents_md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
