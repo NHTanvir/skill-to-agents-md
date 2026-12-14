@@ -1,0 +1,4 @@
+# pinned
+flask==3.0.3
+requests>=2.31  # http
+-r other.txt

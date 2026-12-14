@@ -1,0 +1,21 @@
+version = 1
+
+[[package]]
+name = "azure-cosmos"
+version = "4.9.0"
+
+[[package]]
+name = "azure-identity"
+version = "1.19.0"
+
+[[package]]
+name = "requests"
+version = "2.32.3"
+
+[[package]]
+name = "urllib3"
+version = "2.2.3"
+
+[[package]]
+name = "pytest"
+version = "8.3.4"
